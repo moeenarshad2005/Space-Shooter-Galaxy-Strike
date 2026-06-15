@@ -1,17 +1,12 @@
 Space Shooter - Galaxy Strike
 
-Space Shooter is a 2D arcade-style space shooting game built entirely in Python using the Pygame library. You control a spaceship and fight through 5 levels of 
+Space Shooter is a 2D arcade-style space shooting game built entirely in Python using the Pygame library. You control a spaceship and fight through 5 levels of increasingly difficult enemies, ending each level with a boss fight.
 
-increasingly difficult enemies, ending each level with a boss fight.
-
-How to Play
-
+How to Play:
 Move your ship using WASD or the arrow keys. Hold Space to shoot. Press B to use a bomb which clears all bullets and damages all enemies on screen. Survive all 5 
-
 levels and defeat every boss to win.
 
 Features
-
 The game has 5 levels with a boss at the end of each one. Your ship visually upgrades at the start of every new level, changing colour and gaining extra weapons. 
 
 There are three types of enemies: fighter ships that fly in formation, heavy ships that fire spread shots, and tracking enemies that aim directly at the player. 
